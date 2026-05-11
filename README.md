@@ -64,11 +64,3 @@ Após o treino, avaliação com $\varepsilon = 0$ contra oponente aleatório (10
 
 Q-table com 2.423 estados visitados.
 
-## Entrega
-
-- [x] Notebook `.ipynb` com ambiente, agente e documentação.
-- [ ] Vídeo de 6–10 min explicando MDP, Bellman, resultados.
-
-## Regra eliminatória
-
-Nenhuma biblioteca de RL pronta é utilizada — apenas `random`, `collections` (stdlib) e `matplotlib` (gráficos).
